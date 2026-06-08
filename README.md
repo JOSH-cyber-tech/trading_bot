@@ -229,3 +229,4 @@ clear `✗ ERROR:` prefix.
 | Custom exception hierarchy | Callers can catch at any granularity without importing `requests` |
 | `argparse` sub-commands | Built-in, zero-dependency, familiar UX (`git`-style) |
 | `python-dotenv` optional | Works without it; `.env` is just a convenience for local dev |
+# trading_bot
